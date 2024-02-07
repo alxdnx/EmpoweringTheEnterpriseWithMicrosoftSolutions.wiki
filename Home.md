@@ -1,6 +1,6 @@
 **Welcome to this Wiki!**
 
-Here you will find a list of infolog error resolutions, tips and other learnings
+Here you will find a list of infolog error resolutions, tips and other lessons learned.
 
 - [Infolog error: Batch task failed: Total of the transactions in the year is not 0.00. Total is XX.XX. This is a serious error. Run "Check" on ledger transactions](https://github.com/alxdnx/EmpoweringTheEnterpriseWithMicrosoftSolutions/wiki/Infolog-error:-Batch-task-failed:-Total-of-the-transactions-in-the-year-is-not-0.00.-Total-is-XX.XX.-This-is-a-serious-error.-Run-%22Check%22-on-ledger-transactions.)
 
