@@ -14,13 +14,13 @@ Start a D365 session from an Edge browser
 
 Navigate to General ledger > Inquiries and reports > Financial reports
 
-![image](https://github.com/alxdnx/EmpoweringTheEnterpriseWithMicrosoftSolutions/assets/159359662/b76ec6c3-c213-4234-a74a-96bf40f13fc2)
-
 Select any report and click Edit
 
 The Financial report designer will begin downloading
 
 Login and wait for the designer to open
+
+![image](https://github.com/alxdnx/EmpoweringTheEnterpriseWithMicrosoftSolutions/assets/159359662/b76ec6c3-c213-4234-a74a-96bf40f13fc2)
 
 Once open, go to Tools > Reset data mart
 
