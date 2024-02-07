@@ -4,7 +4,7 @@ The following error appears during year end closing **Infolog error: Batch task 
 
 ![image](https://github.com/alxdnx/EmpoweringTheEnterpriseWithMicrosoftSolutions/assets/159359662/e7e989c7-6d17-4e67-b932-b2631e419b00)
 
-**Possible solution and workaround**
+**Possible solution**
 
 It is possible to continue the year end closing process by disabling the feature called: **Awareness between ledger settlement and year-end close** 
 
