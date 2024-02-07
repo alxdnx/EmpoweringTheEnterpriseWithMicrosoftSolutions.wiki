@@ -2,4 +2,6 @@
 
 Here you will find a list of infolog error resolutions, tips and other learnings
 
-[Infolog error: Batch task failed: Total of the transactions in the year is not 0.00. Total is XX.XX. This is a serious error. Run "Check" on ledger transactions](https://github.com/alxdnx/EmpoweringTheEnterpriseWithMicrosoftSolutions/wiki/Infolog-error:-Batch-task-failed:-Total-of-the-transactions-in-the-year-is-not-0.00.-Total-is-XX.XX.-This-is-a-serious-error.-Run-%22Check%22-on-ledger-transactions.)
+- [Infolog error: Batch task failed: Total of the transactions in the year is not 0.00. Total is XX.XX. This is a serious error. Run "Check" on ledger transactions](https://github.com/alxdnx/EmpoweringTheEnterpriseWithMicrosoftSolutions/wiki/Infolog-error:-Batch-task-failed:-Total-of-the-transactions-in-the-year-is-not-0.00.-Total-is-XX.XX.-This-is-a-serious-error.-Run-%22Check%22-on-ledger-transactions.)
+
+- [Infolog error: A critical error has occurred in function InventStdCostAdjust_StdCostConvert.adjustStdCostFinancial.](https://github.com/alxdnx/EmpoweringTheEnterpriseWithMicrosoftSolutions/wiki/Infolog-error:-A-critical-error-has-occurred-in-function-InventStdCostAdjust_StdCostConvert.adjustStdCostFinancial.)
