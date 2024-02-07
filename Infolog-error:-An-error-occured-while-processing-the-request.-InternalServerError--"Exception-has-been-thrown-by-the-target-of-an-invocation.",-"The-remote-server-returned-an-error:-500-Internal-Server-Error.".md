@@ -2,7 +2,7 @@
 
 After certain events like a Point in Time restore or System Update, the Financial Reports under General ledger > Inquiries and reports > Financial reports may show the following error:
 
-**Infolog error: An error occured while processing the request. (InternalServerError0 <"Exception has been thrown by the target of an invocation.", "The remote server returned an error: (500) Internal Server Error.">**
+**Infolog error: An error occured while processing the request. (InternalServerError) <"Exception has been thrown by the target of an invocation.", "The remote server returned an error: (500) Internal Server Error.">**
 
 ![image](https://github.com/alxdnx/EmpoweringTheEnterpriseWithMicrosoftSolutions/assets/159359662/f6ead7ed-92c1-4c51-83fc-82420a671656)
 
