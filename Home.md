@@ -1,6 +1,7 @@
 **Welcome to this Wiki!**
 
-Here you will find a list of infolog error resolutions, tips and other lessons learned.
+Here you will find a list of infolog error resolutions, tips and other lessons learned. 
+
 About **[me](https://www.linkedin.com/in/alexdena/)**
 
 - [Infolog error: A critical error has occurred in function InventStdCostAdjust_StdCostConvert.adjustStdCostFinancial.](https://github.com/alxdnx/EmpoweringTheEnterpriseWithMicrosoftSolutions/wiki/Infolog-error:-A-critical-error-has-occurred-in-function-InventStdCostAdjust_StdCostConvert.adjustStdCostFinancial.)
