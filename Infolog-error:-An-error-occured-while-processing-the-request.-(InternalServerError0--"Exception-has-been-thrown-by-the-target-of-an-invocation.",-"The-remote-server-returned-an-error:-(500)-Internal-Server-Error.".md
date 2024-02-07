@@ -11,7 +11,9 @@ The Financial Report Designer (originally Management Reporter) datamart needs to
 Start a D365 session from an Edge browser
 
 Navigate to General ledger > Inquiries and reports > Financial reports
-![image](https://github.com/alxdnx/EmpoweringTheEnterpriseWithMicrosoftSolutions/assets/159359662/03ce8cea-5b93-4a46-ab01-9aa1c94c0826)
+
+![image](https://github.com/alxdnx/EmpoweringTheEnterpriseWithMicrosoftSolutions/assets/159359662/d0529e2e-1f81-42c4-ab46-7a1ce2e3faed)
+
 Select any report and click Edit
 
 The Financial report designer will begin downloading
