@@ -1,4 +1,4 @@
-**Welcome to this Wiki!**
+**Welcome to my Wiki!**
 
 Here you will find a list of error resolutions, tips and other lessons learned by working with Microsoft solutions.
 
