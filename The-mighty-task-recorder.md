@@ -1,6 +1,6 @@
+[[_TOC_]]
 
-
-# * The mighty task recorder
+# The mighty task recorder
 
 ## Create a task recorder file to use as a guide for users or developers
 
