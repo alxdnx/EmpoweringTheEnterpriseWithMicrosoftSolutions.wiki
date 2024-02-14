@@ -1,6 +1,6 @@
-[[TOSP]]
+[[_TOSP_]]
 
-[[TOC]]
+[[_TOC_]]
 
 # Create a task recorder file to use as a guide for users or developers
 
