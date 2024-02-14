@@ -10,7 +10,7 @@ As the task recorder will track all your clicks in the user interface once start
 Click on Task recorder.
 Click on Create recording.
 
-![image](https://github.com/alxdnx/EmpoweringTheEnterpriseWithMicrosoftSolutions/assets/159359662/797a421f-1310-4205-8022-600589c4edfb)
+![image](https://github.com/alxdnx/EmpoweringTheEnterpriseWithMicrosoftSolutions/assets/159359662/2ba59500-905c-4f09-8431-3f250430f4c6)
 
 To name recorder consider that business process methodologies favor the use of verbs in infinitive forms to describe the action to perform, for example:
 
