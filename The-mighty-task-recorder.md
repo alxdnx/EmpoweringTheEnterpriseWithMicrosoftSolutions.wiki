@@ -10,7 +10,7 @@ As the task recorder will track all your clicks in the user interface once start
 Click on Task recorder.
 Click on Create recording.
 
-![image](https://github.com/alxdnx/EmpoweringTheEnterpriseWithMicrosoftSolutions/assets/159359662/866f9ac7-5f25-4d6f-adf0-d23414aad470)
+![image](https://github.com/alxdnx/EmpoweringTheEnterpriseWithMicrosoftSolutions/assets/159359662/797a421f-1310-4205-8022-600589c4edfb)
 
 To name recorder consider that business process methodologies favor the use of verbs in infinitive forms to describe the action to perform, for example:
 
@@ -28,7 +28,7 @@ Once all the steps are recorded, a best practice is to go back to Home and Stop 
 
 At that point you will be asked to save the file, and you will have the following options:
 
-![image](https://github.com/alxdnx/EmpoweringTheEnterpriseWithMicrosoftSolutions/assets/159359662/3e08a661-f5da-4921-82f8-ccfee842b5bd)
+![image](https://github.com/alxdnx/EmpoweringTheEnterpriseWithMicrosoftSolutions/assets/159359662/565f0da1-0508-4aab-9a56-81e784c6779a)
 
 1. **Save to this PC.** This will create a .AXTR file that can be used as:
    - An upload for LCS to use in the BPM library. This is the only file type that can be uploaded to LCS.
@@ -47,3 +47,21 @@ At that point you will be asked to save the file, and you will have the followin
 # Upload task recorder to LCS via the BPM user interface
 
 Before uploading the file, you will need to have a business process library created in LCS. You can have many libraries for different purposes such as Testing, Training, Standard operating procedures, etc.
+
+![image](https://github.com/alxdnx/EmpoweringTheEnterpriseWithMicrosoftSolutions/assets/159359662/ca7c17a5-25aa-4f6c-9603-bd735c3bbbfd)
+
+Once you open the desired library:
+
+1. Create a new process, add a name and save. You can upload multiple processes at the same time via Excel, but only when creating a new library.
+2. You can add **Keywords**, that will used as tags in Azure DevOps. Tags are useful for filtering, I will show you how to use them later on.
+
+It is highly recommended to setup the VSTS sync before starting to create processes and upload task recorder files, the sync is what enables the integration between LCS and Azure DevOps.
+
+1. For this integration to work, both the **VSTS sync** and **Sync test cases** options need to be enabled.
+2. **Once enabled do not uncheck the options**, if you reenable them the sync will re-create any test cases with status Closed in DevOps.
+
+![image](https://github.com/alxdnx/EmpoweringTheEnterpriseWithMicrosoftSolutions/assets/159359662/fb6eb063-9f01-4d10-a725-47b4906c9459)
+
+![image](https://github.com/alxdnx/EmpoweringTheEnterpriseWithMicrosoftSolutions/assets/159359662/b6b8748b-f8b4-4ad7-b7d3-61ec5ab766a8)
+
+
