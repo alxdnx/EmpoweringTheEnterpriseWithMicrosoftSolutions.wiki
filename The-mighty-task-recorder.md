@@ -1,6 +1,8 @@
-[[_TOSP_]]
+# Table of contents
 
-[[_TOC_]]
+- [Create a task recorder file to use as a guide for users or developers](#create-a-task-recorder-file-to-use-as-a-guide-for-users-or-developers)
+- [Upload task recorder to LCS via the BPM user interface](#upload-task-recorder-to-lcs-via-the-bpm-user-interface)
+
 
 # Create a task recorder file to use as a guide for users or developers
 
@@ -39,6 +41,8 @@ At that point you will be asked to save the file, and you will have the followin
    - An instruction file for a user or developer to use the Play recording as guide function.
 
 **WARNING:**  Once you click **Return to main menu** the recording will disappear and you will not be able to recover it, my recommendation is to always Save to this PC first, as this allows you to use all the other options. I will describe how to get a Word document from LCS later in this article.
+
+[Back to top](#Table-of-contents)
 
 # Upload task recorder to LCS via the BPM user interface
 
