@@ -1,10 +1,12 @@
 # Table of contents
 
+
 - [Create a task recorder file to use as a guide for users or developers](#create-a-task-recorder-file-to-use-as-a-guide-for-users-or-developers)
 - [Upload task recorder to LCS via the BPM user interface](#upload-task-recorder-to-lcs-via-the-bpm-user-interface)
 - [Download task recorder as Word doc from the BPM user interface](#download-task-recorder-as-word-doc-from-the-bpm-user-interface)
 - [Play recording as guide](#play-recording-as-guide)
 - [Use the task recorder file as a security diagnostics tool](#use-the-task-recorder-file-as-a-security-diagnostics-tool)
+- [Use the task recorder file as part of the corporate Business Process Modeler library in Lifecycle Services](#use-the-task-recorder-file-as-part-of-the-corporate-business-process-modeler-library-in-lifecycle-services)
 - [Use the task recorder as a help article in D365](#use-the-task-recorder-as-a-help-article-in-d365)
 - [Task recorder as a test case, add and execute in a test plan in Azure DevOps](#task-recorder-as-a-test-case--add-and-execute-in-a-test-plan-in-azure-devops)
 - [Additional functions](#additional-functions)
@@ -15,7 +17,6 @@
     + [The development placeholder](#the-development-placeholder)
     + [The task recorder context menu ‘Validate’ option](#the-task-recorder-context-menu--validate--option)
     + [Edit mode on steps](#edit-mode-on-steps)
-- [Final thoughts and things to consider](#final-thoughts-and-things-to-consider)
 
 # Create a task recorder file to use as a guide for users or developers
 
@@ -158,7 +159,7 @@ Once you have recorded the file:
 
 [Back to top](#Table-of-contents)
 
-#Use the task recorder file as part of the corporate Business Process Modeler library in Lifecycle Services
+# Use the task recorder file as part of the corporate Business Process Modeler library in Lifecycle Services
 
 Task recorder files can be saved to LCS BPM libraries right after creating or by uploading them after the fact from an AXTR file saved to your PC. It is always recommended to save to your PC first, since network or authentication issues may cause you to lose your task recorder file.
 
