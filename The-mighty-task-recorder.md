@@ -9,7 +9,8 @@
 
 # Create a task recorder file to use as a guide for users or developers
 
-The task recorder is a tool that will _record_ all your clicks in the D365 Finance and Supply Chain user interface, it is very useful tool that is often overlooked.
+The task recorder is a tool that will _record_ all your clicks in the D365 Finance and Supply Chain user interface, it is a very useful tool that is often overlooked, in this article I will describe the multiple uses it has and how to get most out of it.
+
 Before you start it, it is recommended that you navigate to the **Home** page in D365. Once there, you can follow these steps to get started.
 
 Click on **Task recorder.**
