@@ -6,9 +6,12 @@
 
 # Create a task recorder file to use as a guide for users or developers
 
-As the task recorder will track all your clicks in the user interface once start it, it is recommended to always start the task recorder from the **Home** page in D365. Once there, to create a task recorder click on the Settings icon in D365.
-Click on Task recorder.
-Click on Create recording.
+The task recorder is a tool that will _record_ all your clicks in the D365 Finance and Supply Chain user interface, it is very useful tool that is often overlooked.
+Before you start it, it is recommended that you navigate to the **Home** page in D365. Once there, you can follow these steps to get started.
+
+Click on **Task recorder.**
+
+Click on **Create recording.**
 
 ![image](https://github.com/alxdnx/EmpoweringTheEnterpriseWithMicrosoftSolutions/assets/159359662/2ba59500-905c-4f09-8431-3f250430f4c6)
 
@@ -98,7 +101,7 @@ In this example, I will open the task recording from LCS:
 
 4. Once you select the library, you will need to find the business process task and click OK.
 
-![image](https://github.com/alxdnx/EmpoweringTheEnterpriseWithMicrosoftSolutions/assets/159359662/62a1513c-00ac-4835-bfeb-af4c14a6754e)
+![image](https://github.com/alxdnx/EmpoweringTheEnterpriseWithMicrosoftSolutions/assets/159359662/85454a2c-7f79-4444-8045-db061ed1cba2)
 
 5. Once the task recorder file is loaded, click Open task guide.
 
@@ -113,5 +116,72 @@ In this example, I will open the task recording from LCS:
 ![image](https://github.com/alxdnx/EmpoweringTheEnterpriseWithMicrosoftSolutions/assets/159359662/4c54c6b1-148e-40dc-af5b-f2d5acecc643)
 
 # Use the task recorder file as a security diagnostics tool
+
+Task recorders are also useful to troubleshoot security, especially when customizations are involved.
+Since most people working on configuring the system will use the **System administrator** role or a role different than the end user, it’s often difficult to asses what modifications the end user needs to execute a specific task.
+By using the task recorder file, you can make it easier for system admins to determine what security changes are needed for a role.
+
+Once you have recorded the file:
+
+1. Go to **System administration > Security > Security diagnostics for task recordings**
+
+![image](https://github.com/alxdnx/EmpoweringTheEnterpriseWithMicrosoftSolutions/assets/159359662/6bb20fde-3da7-4c00-862c-fa4d3a1a9768)
+
+2. You can open a local copy of your AXTR file, or you can use the LCS BPM library.
+
+![image](https://github.com/alxdnx/EmpoweringTheEnterpriseWithMicrosoftSolutions/assets/159359662/8c6c8b5c-049c-4772-9ea2-5287eea64da2)
+
+3. Once you load the file, you’ll have the option to select a specific user to assess its security based on the recording’s menu items.
+4. The system will show you if the user is missing permissions.
+
+![image](https://github.com/alxdnx/EmpoweringTheEnterpriseWithMicrosoftSolutions/assets/159359662/88576a98-60b9-4818-9534-19123900010e)
+
+#Use the task recorder file as part of the corporate Business Process Modeler library in Lifecycle Services
+
+Task recorder files can be saved to LCS BPM libraries right after creating or by uploading them after the fact from an AXTR file saved to your PC. It is always recommended to save to your PC first, since network or authentication issues may cause you to lose your task recorder file.
+
+Once the file is uploaded to LCS you will notice the **diagram** icon will appear right next to the business process you uploaded it to.
+
+![image](https://github.com/alxdnx/EmpoweringTheEnterpriseWithMicrosoftSolutions/assets/159359662/c601b55e-438c-4d95-aa31-7bcdb874a8d1)
+
+Once the task recorder is in the LCS BPM library, it will be usable as:
+
+- A guide in the D365 FSC user interface.
+- A security diagnostics for task recordings file.
+- A test case in Azure DevOps – _requires enabling VSTS integration in LCS_
+
+# Use the task recorder as a help article in D365
+
+Another benefit of the task recorder is to have an easily accessible help article that works in the context of the form you are in D365.
+
+To enable this function:
+1. Go to System administration > Setup > System parameters.
+2. The first time you open this, you will be asked to authorize connection to LCS.
+3. Select the corresponding project under Lifecycle Services help configuration
+4. Select the library you want to use for your help files in the Libraries section
+
+![image](https://github.com/alxdnx/EmpoweringTheEnterpriseWithMicrosoftSolutions/assets/159359662/6dda397e-b0d8-4199-a585-1e2f0ec296c9)
+
+To use the help articles:
+1. Navigate to the form where you wish to review the available task guides.
+2. Click on the **Question mark** and then select **About.**
+
+![image](https://github.com/alxdnx/EmpoweringTheEnterpriseWithMicrosoftSolutions/assets/159359662/031660d4-af5e-4e4b-a0cf-7243ffaec166)
+
+3. Once the **About* section, click on the **Question mark** on the top right corner.
+
+![image](https://github.com/alxdnx/EmpoweringTheEnterpriseWithMicrosoftSolutions/assets/159359662/87d290a6-c833-4e43-be1a-ea6351471530)
+
+4. Click on **Task guides**, the list of available task guide based on the form context will appear.
+
+![image](https://github.com/alxdnx/EmpoweringTheEnterpriseWithMicrosoftSolutions/assets/159359662/c45e8fd3-39ff-4db9-b26c-436aacf51605)
+
+5. Click on the desired task guide to see the steps.
+
+![image](https://github.com/alxdnx/EmpoweringTheEnterpriseWithMicrosoftSolutions/assets/159359662/1256eede-a2dc-46ed-a340-aacba1032b9b)
+
+
+
+
 
 
