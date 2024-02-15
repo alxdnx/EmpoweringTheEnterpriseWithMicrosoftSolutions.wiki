@@ -1,6 +1,5 @@
 # Table of contents
 
-
 - [Create a task recorder file to use as a guide for users or developers](#create-a-task-recorder-file-to-use-as-a-guide-for-users-or-developers)
 - [Upload task recorder to LCS via the BPM user interface](#upload-task-recorder-to-lcs-via-the-bpm-user-interface)
 - [Download task recorder as Word doc from the BPM user interface](#download-task-recorder-as-word-doc-from-the-bpm-user-interface)
