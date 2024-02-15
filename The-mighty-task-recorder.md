@@ -2,7 +2,10 @@
 
 - [Create a task recorder file to use as a guide for users or developers](#create-a-task-recorder-file-to-use-as-a-guide-for-users-or-developers)
 - [Upload task recorder to LCS via the BPM user interface](#upload-task-recorder-to-lcs-via-the-bpm-user-interface)
-
+- [Download task recorder as Word doc from the BPM user interface](#download-task-recorder-as-word-doc-from-the-bpm-user-interface)
+- [Play recording as guide](#play-recording-as-guide)
+- [Use the task recorder file as a security diagnostics tool](#use-the-task-recorder-file-as-a-security-diagnostics-tool)
+- [Use the task recorder as a help article in D365](#use-the-task-recorder-as-a-help-article-in-d365)
 
 # Create a task recorder file to use as a guide for users or developers
 
